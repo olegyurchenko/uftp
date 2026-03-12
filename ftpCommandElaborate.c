@@ -236,7 +236,7 @@ int parseCommandPass(ftpDataType *data, int socketId)
 #endif
 
         int searchUserNameIndex;
-        searchUserNameIndex = searchUser(data->clients[socketId].login.name.text, &data->ftpParameters.usersVector);
+        searchUserNameIndex = searchUser(data->clients[socketId].login.name.text, thePass, &data->ftpParameters.usersVector);
 
         if (searchUserNameIndex < 0 ||
             (strcmp(((usersParameters_DataType *)data->ftpParameters.usersVector.Data[searchUserNameIndex])->password, thePass) != 0))

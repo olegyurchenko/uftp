@@ -61,14 +61,15 @@ void destroyConfigurationVectorElement(DYNV_VectorGenericDataType *theVector)
 }
 
 /* Public Functions */
-int searchUser(char *name, DYNV_VectorGenericDataType *usersVector)
+int searchUser(char *name, char *pass, DYNV_VectorGenericDataType *usersVector)
 {
     int returnCode = -1;
     int i = 0;
 
     for (i = 0; i <usersVector->Size; i++)
     {
-        if (strcmp(name, ((usersParameters_DataType *) usersVector->Data[i])->name) == 0)
+        if (strcmp(name, ((usersParameters_DataType *) usersVector->Data[i])->name) == 0
+            && strcmp(pass, ((usersParameters_DataType *) usersVector->Data[i])->password) == 0)
         {
             return i;
         }

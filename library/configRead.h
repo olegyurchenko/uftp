@@ -39,7 +39,7 @@ extern "C" {
 
 /*Public functions */
 void initFtpData(ftpDataType *ftpData);
-int searchUser(char *name, DYNV_VectorGenericDataType *usersVector);
+int searchUser(char *name, char *pass, DYNV_VectorGenericDataType *usersVector);
 void configurationRead(ftpParameters_DataType *ftpParameters, DYNMEM_MemoryTable_DataType **memoryTable);
 void applyConfiguration(ftpParameters_DataType *ftpParameters);
 
