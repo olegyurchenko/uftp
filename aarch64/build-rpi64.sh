@@ -6,6 +6,7 @@ QMAKE=/opt/rpi64/sysroot/opt/qt5/bin/qmake
 PLATFORM=build
 SPEC="linux-aarch64-gnu-g++  CONFIG+=RPI CONFIG+=release"
 $QMAKE ../uftp.pro -r -spec $SPEC
+make clean
 if ! make ; then
   return 1
   exit 1
