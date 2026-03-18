@@ -76,7 +76,7 @@ void initFtpServer(void)
     my_printf("\nRespawn routine okay\n");
 
     //Fork the process
-    respawnProcess();
+    //respawnProcess();
 
     //Init log
     logInit(ftpData.ftpParameters.logFolder, ftpData.ftpParameters.maximumLogFileCount);

@@ -112,7 +112,7 @@ void workerCleanup(cleanUpWorkerArgs *args)
     if (ftpData->clients[theSocketId].workerData.commandProcessed)
     {
         returnCode = socketPrintf(ftpData, theSocketId, "s", ftpData->clients[theSocketId].workerData.theCommandResponse);
-        if (returnCode <= 0)
+        if (returnCode < 0)
         {
             ftpData->clients[theSocketId].closeTheClient = 1;
             LOG_ERROR("socketPrintf"); 
